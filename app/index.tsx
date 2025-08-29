@@ -60,7 +60,7 @@ export default function Screen() {
           <Link href="https://github.com/founded-labs/react-native-reusables" asChild>
             <Button variant="ghost">
               <Text>Star the Repo</Text>
-              <Icon as={StarIcon} />
+              <Icon as={StarIcon} className='animate-spin' />
             </Button>
           </Link>
         </View>
